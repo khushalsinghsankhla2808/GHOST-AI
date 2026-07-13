@@ -1,1 +1,93 @@
 @import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-bg-base: var(--bg-base);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-subtle: var(--bg-subtle);
+  
+  --color-border-default: var(--border-default);
+  --color-border-subtle: var(--border-subtle);
+  
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-faint: var(--text-faint);
+  
+  --color-accent-primary: var(--accent-primary);
+  --color-accent-primary-dim: var(--accent-primary-dim);
+  --color-accent-ai: var(--accent-ai);
+  --color-accent-ai-text: var(--accent-ai-text);
+  
+  --color-state-error: var(--state-error);
+  --color-state-success: var(--state-success);
+  --color-state-warning: var(--state-warning);
+
+  /* Shadcn mappings */
+  --color-background: var(--bg-base);
+  --color-foreground: var(--text-primary);
+  
+  --color-card: var(--bg-surface);
+  --color-card-foreground: var(--text-primary);
+  
+  --color-popover: var(--bg-elevated);
+  --color-popover-foreground: var(--text-primary);
+  
+  --color-primary: var(--accent-primary);
+  --color-primary-foreground: var(--bg-base);
+  
+  --color-secondary: var(--bg-subtle);
+  --color-secondary-foreground: var(--text-primary);
+  
+  --color-muted: var(--bg-subtle);
+  --color-muted-foreground: var(--text-muted);
+  
+  --color-accent: var(--accent-primary-dim);
+  --color-accent-foreground: var(--accent-primary);
+  
+  --color-destructive: var(--state-error);
+  --color-destructive-foreground: var(--text-primary);
+
+  --color-border: var(--border-default);
+  --color-input: var(--border-subtle);
+  --color-ring: var(--accent-primary);
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+:root {
+  --bg-base: #04080F;
+  --bg-surface: #090F1A;
+  --bg-elevated: #0E1625;
+  --bg-subtle: #131D2E;
+  
+  --border-default: #1C2A40;
+  --border-subtle: #243550;
+  
+  --text-primary: #EEF4FF;
+  --text-secondary: #A8BDD6;
+  --text-muted: #5C7A99;
+  --text-faint: #334D66;
+  
+  --accent-primary: #72D9F5;
+  --accent-primary-dim: rgba(114, 217, 245, 0.10);
+  --accent-ai: #4A6FE8;
+  --accent-ai-text: #7E9FF5;
+  
+  --state-error: #FF5A5F;
+  --state-success: #3DD68C;
+  --state-warning: #F5A623;
+
+  --radius: 0.5rem;
+}
+
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+}
